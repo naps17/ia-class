@@ -1,0 +1,7 @@
+__pycache__/
+uploads/
+db.json
+*.pyc
+.DS_Store
+venv/
+env/
