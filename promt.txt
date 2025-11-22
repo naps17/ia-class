@@ -1,0 +1,1 @@
+Crea un OCR con la tecnologia mas cencilla, que lea una diferentes tipos de archivos. ejemplo png, jpg, pdf, 
